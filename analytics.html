@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HazMat GIS - Analytics</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">HazMat GIS</div>
+
+        <nav>
+            <a href="index.html" data-i18n="home">Home</a>
+            <a href="analytics.html" class="active" data-i18n="analytics">Analytics</a>
+            <a href="about.html" data-i18n="about">About</a>
+            <button id="languageBtn">العربية</button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+
+        <h1 data-i18n="analytics">Analytics</h1>
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <span data-i18n="facilities">Fuel Facilities</span>
+                <strong id="facilityCount">-</strong>
+            </div>
+
+            <div class="stat-card">
+                <span data-i18n="stations">Fuel Stations</span>
+                <strong id="stationCount">-</strong>
+            </div>
+
+            <div class="stat-card">
+                <span data-i18n="hospitals">Hospitals</span>
+                <strong id="hospitalCount">-</strong>
+            </div>
+
+            <div class="stat-card">
+                <span data-i18n="fireStations">Fire Stations</span>
+                <strong id="fireCount">-</strong>
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h2 data-i18n="routeComparison">Route Comparison</h2>
+
+            <p id="bufferInfo"></p>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th data-i18n="route">Route</th>
+                            <th data-i18n="distance">Distance</th>
+                            <th data-i18n="duration">Duration</th>
+                            <th data-i18n="estimatedPopulation">Population</th>
+                            <th data-i18n="highDensityAreas">High Density Areas</th>
+                            <th data-i18n="averageHospital">Nearest Hospital</th>
+                            <th data-i18n="averageFire">Nearest Fire Station</th>
+                            <th data-i18n="populationCoverage">Population Data Coverage</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="results"></tbody>
+                </table>
+
+            </div>
+
+            <p id="message"></p>
+
+        </div>
+
+        <div class="panel">
+
+            <h2 data-i18n="analysisNotes">Analysis Notes</h2>
+
+            <p data-i18n="populationNote"></p>
+            <p data-i18n="emergencyNote"></p>
+            <p data-i18n="routingNote"></p>
+
+        </div>
+
+        <a href="index.html" class="link-button" data-i18n="home">
+            Home
+        </a>
+
+    </main>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/analytics.js"></script>
+
+</body>
+</html>

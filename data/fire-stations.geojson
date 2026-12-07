@@ -1,0 +1,752 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-07T20:38:50Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/170019231",
+      "properties": {
+        "@id": "way/170019231",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "مطافئ 6 أكتوبر",
+        "name:ar": "مطافئ 6 أكتوبر",
+        "name:en": "6th October Fire Station",
+        "operator": "حكومى",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.915973,
+          29.945228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/210636126",
+      "properties": {
+        "@id": "way/210636126",
+        "addr:city": "مدينة السادات",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "مركز إطفاء السكنية",
+        "name:ar": "مركز إطفاء السكنية",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.502066,
+          30.3709052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/301227938",
+      "properties": {
+        "@id": "way/301227938",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "المطافئ",
+        "name:ar": "المطافئ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9059106,
+          31.1950776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/512417734",
+      "properties": {
+        "@id": "node/512417734",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3689579,
+          30.0672492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/564939657",
+      "properties": {
+        "@id": "way/564939657",
+        "addr:city": "دسوق",
+        "addr:street": "الميدان الإبراهيمي",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "وحدة إطفاء دسوق",
+        "name:ar": "وحدة إطفاء دسوق",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.6454552,
+          31.1274494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/570066363",
+      "properties": {
+        "@id": "node/570066363",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.7441051,
+          30.3028631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/583581858",
+      "properties": {
+        "@id": "way/583581858",
+        "amenity": "fire_station",
+        "building": "yes",
+        "building:levels": "2",
+        "height": "6",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.0319092,
+          31.2873083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/751628797",
+      "properties": {
+        "@id": "way/751628797",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "مطافئ قصر العينى",
+        "name:ar": "مطافئ قصر العينى",
+        "name:en": "Kasr El Ainy Fire Station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2294011,
+          30.0301816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/984675364",
+      "properties": {
+        "@id": "way/984675364",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "محطه اطفاء حريق",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.188721,
+          30.031002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/987129754",
+      "properties": {
+        "@id": "node/987129754",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2819733,
+          30.0563657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015362866",
+      "properties": {
+        "@id": "way/1015362866",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9944828,
+          31.2191533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015362867",
+      "properties": {
+        "@id": "way/1015362867",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9947532,
+          31.2192601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015362868",
+      "properties": {
+        "@id": "way/1015362868",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9949624,
+          31.2192831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015362869",
+      "properties": {
+        "@id": "way/1015362869",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.995455,
+          31.2193226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015679034",
+      "properties": {
+        "@id": "way/1015679034",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9969672,
+          31.2189017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015679035",
+      "properties": {
+        "@id": "way/1015679035",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9969224,
+          31.2196056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015679036",
+      "properties": {
+        "@id": "way/1015679036",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9962985,
+          31.2193981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015679037",
+      "properties": {
+        "@id": "way/1015679037",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9963074,
+          31.2191319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015679038",
+      "properties": {
+        "@id": "way/1015679038",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9963304,
+          31.2187893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1015679039",
+      "properties": {
+        "@id": "way/1015679039",
+        "amenity": "fire_station",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9960712,
+          31.2185631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1034005659",
+      "properties": {
+        "@id": "way/1034005659",
+        "amenity": "fire_station",
+        "layer": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9956323,
+          31.2190999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1118762843",
+      "properties": {
+        "@id": "way/1118762843",
+        "amenity": "fire_station",
+        "building": "fire_station",
+        "fire_station:type": "airport",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8873679,
+          30.1117119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1120356159",
+      "properties": {
+        "@id": "way/1120356159",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "مطافي الجيزة",
+        "name:ar": "مطافي الجيزة",
+        "operator": "الإدارة العامة للحماية المدنية بالجيزة",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.201365,
+          30.034204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1195158320",
+      "properties": {
+        "@id": "node/1195158320",
+        "amenity": "fire_station",
+        "name": "محطة إطفاء صلاح الدين",
+        "name:ar": "محطة إطفاء صلاح الدين",
+        "name:en": "Salah El Din Fire Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3309138,
+          30.094396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1379118653",
+      "properties": {
+        "@id": "way/1379118653",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "مطافي عين الصيرة",
+        "name:ar": "مطافي عين الصيرة",
+        "operator": "الإدارة العامة للحماية المدنية بالقاهرة",
+        "source": "microsoft/BuildingFootprints",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2412261,
+          30.015648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456880272",
+      "properties": {
+        "@id": "way/1456880272",
+        "amenity": "fire_station",
+        "name": "ادارة الحمايه المدنية زايد 2",
+        "name:ar": "ادارة الحمايه المدنية زايد 2",
+        "name:en": "Fire Station Zayed 2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.9749106,
+          30.0411622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456880273",
+      "properties": {
+        "@id": "way/1456880273",
+        "amenity": "fire_station",
+        "name": "ادارة الحمايه المدنية زايد 1",
+        "name:ar": "ادارة الحمايه المدنية زايد 1",
+        "name:en": "Fire Station Zayed 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.00927,
+          30.0377671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1501997088",
+      "properties": {
+        "@id": "node/1501997088",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2237961,
+          30.1833603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1824916904",
+      "properties": {
+        "@id": "node/1824916904",
+        "amenity": "fire_station",
+        "name": "مطافي السنبلاوين",
+        "name:ar": "مطافي السنبلاوين",
+        "name:en": "Al-Sunbullawayn Fire Department"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.4592804,
+          30.883378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1937391236",
+      "properties": {
+        "@id": "node/1937391236",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.9418872,
+          29.978314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3119541337",
+      "properties": {
+        "@id": "node/3119541337",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3956564,
+          31.0474638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3119541338",
+      "properties": {
+        "@id": "node/3119541338",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3889082,
+          31.048264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3157857224",
+      "properties": {
+        "@id": "node/3157857224",
+        "amenity": "fire_station",
+        "name": "Fire Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3267534,
+          30.1051579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4016850207",
+      "properties": {
+        "@id": "node/4016850207",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9930528,
+          31.240898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4432276692",
+      "properties": {
+        "@id": "node/4432276692",
+        "addr:postcode": "11321",
+        "addr:street": "طومان باى",
+        "amenity": "fire_station",
+        "name": "مطافئ الزيتون",
+        "name:ar": "مطافئ الزيتون",
+        "name:en": "Al zaytone fire station",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3121846,
+          30.1003789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4534948889",
+      "properties": {
+        "@id": "node/4534948889",
+        "amenity": "fire_station",
+        "name": "قسم اطفاء شبرا الخيمه",
+        "name:ar": "قسم اطفاء شبرا الخيمه",
+        "name:en": "Shobra al-kheima fire station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2462273,
+          30.1171072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5551667837",
+      "properties": {
+        "@id": "node/5551667837",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.8322609,
+          31.5087551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10266018007",
+      "properties": {
+        "@id": "node/10266018007",
+        "amenity": "fire_station",
+        "name": "وحده إطفاء كفر طهرمس"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1851802,
+          30.0151152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13188218933",
+      "properties": {
+        "@id": "node/13188218933",
+        "amenity": "fire_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2840583,
+          29.9255532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13205799138",
+      "properties": {
+        "@id": "node/13205799138",
+        "addr:country": "EG",
+        "addr:district": "الجيزه",
+        "addr:district:en": "Al Giza",
+        "addr:housenumber": "4",
+        "addr:postcode": "12513",
+        "addr:province": "الجيزه",
+        "addr:province:en": "Giza",
+        "addr:street": "شارع همدان",
+        "addr:street:en": "Hamdan Street",
+        "addr:subdistrict": "اولى",
+        "addr:subdistrict:en": "First",
+        "amenity": "fire_station",
+        "name": "نقطة إطفاء همدان",
+        "name:ar": "نقطة إطفاء همدان",
+        "operator": "الإدارة العامة للحماية المدنية بالجيزة"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2144866,
+          30.0160118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13205799139",
+      "properties": {
+        "@id": "node/13205799139",
+        "amenity": "fire_station",
+        "name": "مطافي القاهرة",
+        "name:ar": "مطافي القاهرة",
+        "official_name": "مقر إدارة الحماية المدنية وإطفاء القاهرة",
+        "operator": "إدارة الحماية المدنية وإطفاء القاهرة"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2496049,
+          30.0498285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13301725197",
+      "properties": {
+        "@id": "node/13301725197",
+        "amenity": "fire_station",
+        "check_date": "2025-11-13",
+        "name": "نقطة إطفاء الحي المتميز"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.9804088,
+          29.9913701
+        ]
+      }
+    }
+  ]
+}

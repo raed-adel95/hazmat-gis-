@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HazMat GIS</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">HazMat GIS</div>
+
+        <nav>
+            <a href="index.html" class="active" data-i18n="home">Home</a>
+            <a href="analytics.html" data-i18n="analytics">Analytics</a>
+            <a href="about.html" data-i18n="about">About</a>
+            <button id="languageBtn">العربية</button>
+        </nav>
+    </header>
+
+    <main class="workspace">
+
+        <aside class="sidebar">
+
+            <section>
+                <h2 data-i18n="routePlanning">Route Planning</h2>
+
+                <label for="origin" data-i18n="origin">Fuel Facility</label>
+                <select id="origin">
+                    <option value="">Select facility</option>
+                </select>
+
+                <label for="destination" data-i18n="destination">Fuel Station</label>
+                <select id="destination">
+                    <option value="">Select station</option>
+                </select>
+
+                <button id="calculateBtn" class="primary" data-i18n="calculate">
+                    Calculate Routes
+                </button>
+
+                <div id="status" role="status"></div>
+            </section>
+
+            <section>
+                <h2 data-i18n="mapLayers">Map Layers</h2>
+
+                <label class="check">
+                    <input type="checkbox" id="facilityLayer" checked>
+                    <span class="dot facility"></span>
+                    <span data-i18n="facilities">Fuel Facilities</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="fuelLayer" checked>
+                    <span class="dot fuel"></span>
+                    <span data-i18n="stations">Fuel Stations</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="hospitalLayer">
+                    <span class="dot hospital"></span>
+                    <span data-i18n="hospitals">Hospitals</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="fireLayer">
+                    <span class="dot fire"></span>
+                    <span data-i18n="fireStations">Fire Stations</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="populationLayer">
+                    <span class="dot population"></span>
+                    <span data-i18n="population">Population Density</span>
+                </label>
+            </section>
+
+            <section>
+                <h2 data-i18n="spatialAnalysis">Spatial Analysis</h2>
+
+                <label for="bufferDistance" data-i18n="bufferDistance">
+                    Buffer Distance
+                </label>
+
+                <select id="bufferDistance">
+                    <option value="0.25">250 m</option>
+                    <option value="0.5" selected>500 m</option>
+                    <option value="1">1000 m</option>
+                </select>
+
+                <button id="analyzeBtn" class="primary" disabled data-i18n="analyze">
+                    Analyze Routes
+                </button>
+
+                <div id="routeResults"></div>
+
+                <a href="analytics.html" class="link-button" data-i18n="viewAnalytics">
+                    View Analytics
+                </a>
+            </section>
+
+            <section>
+                <h2 data-i18n="simulation">Vehicle Simulation</h2>
+
+                <button id="startBtn" class="success" disabled data-i18n="start">
+                    Start Simulation
+                </button>
+
+                <button id="stopBtn" class="secondary" disabled data-i18n="stop">
+                    Stop Simulation
+                </button>
+
+                <div id="simulationStatus" role="status"></div>
+            </section>
+
+            <button id="resetBtn" class="secondary" data-i18n="reset">
+                Reset
+            </button>
+
+        </aside>
+
+        <div class="map-container">
+            <div id="map"></div>
+        </div>
+
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.2.0/turf.min.js"></script>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/routing.js"></script>
+    <script src="js/analysis.js"></script>
+    <script src="js/simulation.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HazMat GIS - About</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">HazMat GIS</div>
+
+        <nav>
+            <a href="index.html" data-i18n="home">Home</a>
+            <a href="analytics.html" data-i18n="analytics">Analytics</a>
+            <a href="about.html" class="active" data-i18n="about">About</a>
+            <button id="languageBtn">العربية</button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+
+        <h1 data-i18n="projectTitle"></h1>
+
+        <div class="panel">
+            <h2 data-i18n="projectOverview"></h2>
+            <p data-i18n="overviewText"></p>
+        </div>
+
+        <div class="panel">
+            <h2 data-i18n="objectives"></h2>
+
+            <ul>
+                <li data-i18n="objective1"></li>
+                <li data-i18n="objective2"></li>
+                <li data-i18n="objective3"></li>
+                <li data-i18n="objective4"></li>
+                <li data-i18n="objective5"></li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h2 data-i18n="dataSources"></h2>
+
+            <ul>
+                <li>
+                    <a href="https://www.openstreetmap.org/" target="_blank">
+                        OpenStreetMap
+                    </a>
+                    - <span data-i18n="osmSource"></span>
+                </li>
+
+                <li>
+                    <a href="https://hub.worldpop.org/geodata/summary?id=75887" target="_blank">
+                        WorldPop 2025
+                    </a>
+                    - <span data-i18n="worldpopSource"></span>
+                </li>
+
+                <li>
+                    <a href="https://project-osrm.org/" target="_blank">
+                        OSRM
+                    </a>
+                    - <span data-i18n="osrmSource"></span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h2 data-i18n="technologies"></h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Leaflet.js</li>
+                <li>Turf.js</li>
+                <li>GeoJSON</li>
+                <li>OSRM</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h2 data-i18n="limitations"></h2>
+
+            <p data-i18n="populationNote"></p>
+            <p data-i18n="emergencyNote"></p>
+            <p data-i18n="routingNote"></p>
+            <p data-i18n="academicNote"></p>
+        </div>
+
+    </main>
+
+    <script src="js/i18n.js"></script>
+
+</body>
+</html>

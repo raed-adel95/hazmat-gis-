@@ -1,0 +1,1191 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-07T20:39:50Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/28830035",
+      "properties": {
+        "@id": "way/28830035",
+        "industrial": "refinery",
+        "landuse": "industrial",
+        "name": "Mostorod",
+        "operator": "EGPC",
+        "@geometry": "center",
+        "governorate": "Qalyubia Governorate",
+        "district": "Shubra Al-Khayma 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2990714,
+          30.1424909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/93602398",
+      "properties": {
+        "@id": "way/93602398",
+        "alt_name": "Sidi Kerir Sea Terminal",
+        "industrial": "oil",
+        "landuse": "industrial",
+        "name": "Sidi Kerir tanker facility",
+        "note": "name identification is tentative",
+        "operator": "Arab Petroleum Pipeline Co.",
+        "@geometry": "center",
+        "governorate": "Alexandria Governorate",
+        "district": "Al Amreia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6740944,
+          31.0479093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/94071581",
+      "properties": {
+        "@id": "way/94071581",
+        "industrial": "refinery",
+        "landuse": "industrial",
+        "name": "Tanta refinery",
+        "operator": "EGPC",
+        "@geometry": "center",
+        "governorate": "Gharbiyya Governorate",
+        "district": "Tanta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.9630575,
+          30.793166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/179095437",
+      "properties": {
+        "@id": "way/179095437",
+        "barrier": "wall",
+        "industrial": "refinery",
+        "landuse": "industrial",
+        "@geometry": "center",
+        "governorate": "Alexandria Governorate",
+        "district": "Mina Al-Basal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8602308,
+          31.1552223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/352862333",
+      "properties": {
+        "@id": "way/352862333",
+        "chemical": "chloralkali",
+        "industrial": "refinery",
+        "landuse": "industrial",
+        "name": "Amerya refinery",
+        "operator": "EGPC",
+        "@geometry": "center",
+        "governorate": "Alexandria Governorate",
+        "district": "Al Amreia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8441266,
+          31.0051327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/352865112",
+      "properties": {
+        "@id": "way/352865112",
+        "industrial": "refinery",
+        "landuse": "industrial",
+        "name": "MIDOR",
+        "operator": "EGPC",
+        "@geometry": "center",
+        "governorate": "Alexandria Governorate",
+        "district": "Al Amreia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8677571,
+          31.0967429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654896968",
+      "properties": {
+        "@id": "way/654896968",
+        "barrier": "wall",
+        "industrial": "refinery",
+        "landuse": "industrial",
+        "@geometry": "center",
+        "governorate": "Alexandria Governorate",
+        "district": "Mina Al-Basal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.856944,
+          31.1539207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654896972",
+      "properties": {
+        "@id": "way/654896972",
+        "barrier": "wall",
+        "industrial": "refinery",
+        "landuse": "industrial",
+        "@geometry": "center",
+        "governorate": "Alexandria Governorate",
+        "district": "Mina Al-Basal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8552441,
+          31.1528316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/841692172",
+      "properties": {
+        "@id": "way/841692172",
+        "industrial": "oil",
+        "landuse": "industrial",
+        "name": "Edku Petroleum Company",
+        "@geometry": "center",
+        "governorate": "Beheira Governorate",
+        "district": "Idku"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.3270882,
+          31.3608896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1132227456",
+      "properties": {
+        "@id": "node/1132227456",
+        "description": "6 SBMs capable of accommodating vessels 150,000 to 400,000 DWT",
+        "harbour": "yes",
+        "industrial": "oil",
+        "name": "Sidi Kerir tanker facility",
+        "operator": "Arab Petroleum Pipelines CO (SUMED)",
+        "seamark:harbour:category": "tanker",
+        "seamark:type": "harbour",
+        "source": "Bing",
+        "website": "https://www.sumed.org/",
+        "governorate": "",
+        "district": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6696548,
+          31.0555061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/1",
+      "properties": {
+        "name": "Fuel Depot 01",
+        "name:en": "Fuel Depot 01",
+        "name:ar": "مستودع وقود 01",
+        "source": "synthetic",
+        "governorate": "Cairo Governorate",
+        "district": "Nasr City",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.35,
+          30.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/2",
+      "properties": {
+        "name": "Fuel Depot 02",
+        "name:en": "Fuel Depot 02",
+        "name:ar": "مستودع وقود 02",
+        "source": "synthetic",
+        "governorate": "Cairo Governorate",
+        "district": "Maadi",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.29,
+          29.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/3",
+      "properties": {
+        "name": "Fuel Depot 03",
+        "name:en": "Fuel Depot 03",
+        "name:ar": "مستودع وقود 03",
+        "source": "synthetic",
+        "governorate": "Cairo Governorate",
+        "district": "Shroq",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.48,
+          30.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/4",
+      "properties": {
+        "name": "Fuel Depot 04",
+        "name:en": "Fuel Depot 04",
+        "name:ar": "مستودع وقود 04",
+        "source": "synthetic",
+        "governorate": "Giza Governorate",
+        "district": "Al-Ahram",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.15,
+          30.01
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/5",
+      "properties": {
+        "name": "Fuel Depot 05",
+        "name:en": "Fuel Depot 05",
+        "name:ar": "مستودع وقود 05",
+        "source": "synthetic",
+        "governorate": "Giza Governorate",
+        "district": "6 October-1",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.95,
+          29.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/6",
+      "properties": {
+        "name": "Fuel Depot 06",
+        "name:en": "Fuel Depot 06",
+        "name:ar": "مستودع وقود 06",
+        "source": "synthetic",
+        "governorate": "Qalyubia Governorate",
+        "district": "Tukh",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.18,
+          30.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/7",
+      "properties": {
+        "name": "Fuel Depot 07",
+        "name:en": "Fuel Depot 07",
+        "name:ar": "مستودع وقود 07",
+        "source": "synthetic",
+        "governorate": "Qalyubia Governorate",
+        "district": "Banha",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2,
+          30.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/8",
+      "properties": {
+        "name": "Fuel Depot 08",
+        "name:en": "Fuel Depot 08",
+        "name:ar": "مستودع وقود 08",
+        "source": "synthetic",
+        "governorate": "Alexandria Governorate",
+        "district": "Al Amreia",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.93,
+          31.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/9",
+      "properties": {
+        "name": "Fuel Depot 09",
+        "name:en": "Fuel Depot 09",
+        "name:ar": "مستودع وقود 09",
+        "source": "synthetic",
+        "governorate": "Alexandria Governorate",
+        "district": "Al Amreia",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.77,
+          31.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/10",
+      "properties": {
+        "name": "Fuel Depot 10",
+        "name:en": "Fuel Depot 10",
+        "name:ar": "مستودع وقود 10",
+        "source": "synthetic",
+        "governorate": "Alexandria Governorate",
+        "district": "Muntazah",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.05,
+          31.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/11",
+      "properties": {
+        "name": "Fuel Depot 11",
+        "name:en": "Fuel Depot 11",
+        "name:ar": "مستودع وقود 11",
+        "source": "synthetic",
+        "governorate": "Beheira Governorate",
+        "district": "Damanhur",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.47,
+          31.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/12",
+      "properties": {
+        "name": "Fuel Depot 12",
+        "name:en": "Fuel Depot 12",
+        "name:ar": "مستودع وقود 12",
+        "source": "synthetic",
+        "governorate": "Beheira Governorate",
+        "district": "Al-Dilingat",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.35,
+          30.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/13",
+      "properties": {
+        "name": "Fuel Depot 13",
+        "name:en": "Fuel Depot 13",
+        "name:ar": "مستودع وقود 13",
+        "source": "synthetic",
+        "governorate": "Gharbiyya Governorate",
+        "district": "Tanta 2",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.0,
+          30.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/14",
+      "properties": {
+        "name": "Fuel Depot 14",
+        "name:en": "Fuel Depot 14",
+        "name:ar": "مستودع وقود 14",
+        "source": "synthetic",
+        "governorate": "Gharbiyya Governorate",
+        "district": "El Mahalla El Kobra",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.12,
+          30.97
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/15",
+      "properties": {
+        "name": "Fuel Depot 15",
+        "name:en": "Fuel Depot 15",
+        "name:ar": "مستودع وقود 15",
+        "source": "synthetic",
+        "governorate": "Al Sharqia Governorate",
+        "district": "Zaqaziq",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.5,
+          30.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/16",
+      "properties": {
+        "name": "Fuel Depot 16",
+        "name:en": "Fuel Depot 16",
+        "name:ar": "مستودع وقود 16",
+        "source": "synthetic",
+        "governorate": "Al Sharqia Governorate",
+        "district": "Abu Kabir",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.72,
+          30.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/17",
+      "properties": {
+        "name": "Fuel Depot 17",
+        "name:en": "Fuel Depot 17",
+        "name:ar": "مستودع وقود 17",
+        "source": "synthetic",
+        "governorate": "Monufia Governorate",
+        "district": "Shibin al-Kum",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.98,
+          30.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/18",
+      "properties": {
+        "name": "Fuel Depot 18",
+        "name:en": "Fuel Depot 18",
+        "name:ar": "مستودع وقود 18",
+        "source": "synthetic",
+        "governorate": "Monufia Governorate",
+        "district": "Minuf",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.87,
+          30.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/19",
+      "properties": {
+        "name": "Fuel Depot 19",
+        "name:en": "Fuel Depot 19",
+        "name:ar": "مستودع وقود 19",
+        "source": "synthetic",
+        "governorate": "Dakahlia Governorate",
+        "district": "El Mansora 1",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.38,
+          31.04
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic/20",
+      "properties": {
+        "name": "Fuel Depot 20",
+        "name:en": "Fuel Depot 20",
+        "name:ar": "مستودع وقود 20",
+        "source": "synthetic",
+        "governorate": "Dakahlia Governorate",
+        "district": "Shirbin",
+        "purpose": "Academic simulation only; not a real facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.58,
+          31.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 21",
+        "name:en": "Fuel Depot 21",
+        "name:ar": "مستودع وقود 21",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Alexandria Governorate",
+        "district": "Bab Sharqi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.92988,
+          31.207884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 22",
+        "name:en": "Fuel Depot 22",
+        "name:ar": "مستودع وقود 22",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Cairo Governorate",
+        "district": "Basatin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.312296,
+          29.968587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 23",
+        "name:en": "Fuel Depot 23",
+        "name:ar": "مستودع وقود 23",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Alexandria Governorate",
+        "district": "Al Dikhila"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.837589,
+          31.143907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 24",
+        "name:en": "Fuel Depot 24",
+        "name:ar": "مستودع وقود 24",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Cairo Governorate",
+        "district": "Shroq"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.636032,
+          30.116279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 25",
+        "name:en": "Fuel Depot 25",
+        "name:ar": "مستودع وقود 25",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Giza Governorate",
+        "district": "Zemam Out"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.058537,
+          29.958241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 26",
+        "name:en": "Fuel Depot 26",
+        "name:ar": "مستودع وقود 26",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Cairo Governorate",
+        "district": "Nasr City"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.334809,
+          30.067296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 27",
+        "name:en": "Fuel Depot 27",
+        "name:ar": "مستودع وقود 27",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Cairo Governorate",
+        "district": "Nasr City"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.361222,
+          29.97972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 28",
+        "name:en": "Fuel Depot 28",
+        "name:ar": "مستودع وقود 28",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Giza Governorate",
+        "district": "Giza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.166404,
+          29.975012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 29",
+        "name:en": "Fuel Depot 29",
+        "name:ar": "مستودع وقود 29",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Beheira Governorate",
+        "district": "Abu-l-Matamir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.22505,
+          30.516724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 30",
+        "name:en": "Fuel Depot 30",
+        "name:ar": "مستودع وقود 30",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Gharbiyya Governorate",
+        "district": "El Mahalla El Kobra 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.167816,
+          30.973593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 31",
+        "name:en": "Fuel Depot 31",
+        "name:ar": "مستودع وقود 31",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Giza Governorate",
+        "district": "Zamalik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.221818,
+          30.061106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 32",
+        "name:en": "Fuel Depot 32",
+        "name:ar": "مستودع وقود 32",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Giza Governorate",
+        "district": "Zemam Out"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.011829,
+          30.105827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 33",
+        "name:en": "Fuel Depot 33",
+        "name:ar": "مستودع وقود 33",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Gharbiyya Governorate",
+        "district": "El Mahalla El Kobra 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.162619,
+          30.966092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 34",
+        "name:en": "Fuel Depot 34",
+        "name:ar": "مستودع وقود 34",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Al Sharqia Governorate",
+        "district": "Abu Kabir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.668122,
+          30.727014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 35",
+        "name:en": "Fuel Depot 35",
+        "name:ar": "مستودع وقود 35",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Qalyubia Governorate",
+        "district": "Tukh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.235485,
+          30.34425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 36",
+        "name:en": "Fuel Depot 36",
+        "name:ar": "مستودع وقود 36",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Beheira Governorate",
+        "district": "Abu-l-Matamir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.071692,
+          30.678707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 37",
+        "name:en": "Fuel Depot 37",
+        "name:ar": "مستودع وقود 37",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Qalyubia Governorate",
+        "district": "Zemam Out"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.463181,
+          30.19176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 38",
+        "name:en": "Fuel Depot 38",
+        "name:ar": "مستودع وقود 38",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Alexandria Governorate",
+        "district": "Al Amreia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.870416,
+          31.106733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 39",
+        "name:en": "Fuel Depot 39",
+        "name:ar": "مستودع وقود 39",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Al Sharqia Governorate",
+        "district": "Zemam Out"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.670203,
+          30.251504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 40",
+        "name:en": "Fuel Depot 40",
+        "name:ar": "مستودع وقود 40",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Al Sharqia Governorate",
+        "district": "Zaqaziq"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.511381,
+          30.569369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 41",
+        "name:en": "Fuel Depot 41",
+        "name:ar": "مستودع وقود 41",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Alexandria Governorate",
+        "district": "Muntazah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.002458,
+          31.250472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 42",
+        "name:en": "Fuel Depot 42",
+        "name:ar": "مستودع وقود 42",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Beheira Governorate",
+        "district": "Al-Rahmaniyya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.671308,
+          31.095064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 43",
+        "name:en": "Fuel Depot 43",
+        "name:ar": "مستودع وقود 43",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Qalyubia Governorate",
+        "district": "Minya al-Qamh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.291775,
+          30.465549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 44",
+        "name:en": "Fuel Depot 44",
+        "name:ar": "مستودع وقود 44",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Qalyubia Governorate",
+        "district": "Al Khanka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.361553,
+          30.16446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 45",
+        "name:en": "Fuel Depot 45",
+        "name:ar": "مستودع وقود 45",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Gharbiyya Governorate",
+        "district": "El Mahalla El Kobra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.182121,
+          30.977283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 46",
+        "name:en": "Fuel Depot 46",
+        "name:ar": "مستودع وقود 46",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Dakahlia Governorate",
+        "district": "El Mansora 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.38604,
+          31.046115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 47",
+        "name:en": "Fuel Depot 47",
+        "name:ar": "مستودع وقود 47",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Al Sharqia Governorate",
+        "district": "Zemam Out"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.743107,
+          30.307528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 48",
+        "name:en": "Fuel Depot 48",
+        "name:ar": "مستودع وقود 48",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Dakahlia Governorate",
+        "district": "El Mansora 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.383162,
+          31.031926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 49",
+        "name:en": "Fuel Depot 49",
+        "name:ar": "مستودع وقود 49",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Beheira Governorate",
+        "district": "Al Amreia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.922522,
+          30.821454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fuel Depot 50",
+        "name:en": "Fuel Depot 50",
+        "name:ar": "مستودع وقود 50",
+        "source": "synthetic",
+        "purpose": "Academic simulation only; not a real facility",
+        "governorate": "Dakahlia Governorate",
+        "district": "Sinbillawin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.461129,
+          30.885209
+        ]
+      }
+    }
+  ]
+}
